@@ -1,0 +1,17 @@
+displayName: AnythingLLM OIDC SSO
+type: middleware
+import: github.com/devantage/traefik-anythingllm-oidc-sso
+summary: Authenticates AnythingLLM users via OIDC
+iconPath: .assets/icon.png
+testData:
+  oidcProviderConfigEndpoint: https://login.example.com/.well-known/openid-configuration
+  oidcProviderAuthorizationEndpoint: https://login.example.com/oauth2/v1/authorize
+  oidcProviderTokenEndpoint: https://login.example.com/oauth2/v1/token
+  oidcProviderUserInfoEndpoint: https://login.example.com/oauth2/v1/userinfo
+  oidcProviderEndSessionEndpoint: https://login.example.com/oauth2/v1/logout
+  oidcProviderClientId: clientId
+  oidcProviderClientSecret: clientSecret
+  anythingLLMBaseURL: https://anythingllm.example.com
+  anythingLLMApiKey: apiKey
+  logoutFlow: explicit
+  sessionSecret: sessionSecret
